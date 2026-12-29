@@ -1,6 +1,6 @@
 # Analog Communications: Modulation & Demodulation
 
-**Group 3, Section 2**
+
 
 - Farah Ahmed
 - Farah Elsaid
